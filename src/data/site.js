@@ -32,6 +32,17 @@ export const PROJECTS = [
     url: "https://giovannabordao.com.br/",
   },
   {
+    id: "lorena",
+    title: "Lorena Vaz — Massoterapeuta",
+    year: "2025",
+    initial: "LV",
+    visualClass: "project-visual--wellness",
+    description:
+      "Landing page de estética e bem-estar integrado: apresentação de serviços, propósito profissional e conversão para agendamento — com visual acolhedor e foco em mobile.",
+    tags: ["React", "Vercel", "Conversão"],
+    url: "https://lorenavaz.vercel.app/",
+  },
+  {
     id: "quarteto",
     title: "O Quarteto — SST",
     year: "2026",

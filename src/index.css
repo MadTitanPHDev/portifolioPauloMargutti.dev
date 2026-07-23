@@ -552,6 +552,10 @@ button {
   background: linear-gradient(145deg, #454545, #03fa6e 55%, #84ffb9);
 }
 
+.project-visual--wellness {
+  background: linear-gradient(145deg, #2f2f2f, #84ffb9 45%, #03fa6e);
+}
+
 .project-visual--sst {
   background: linear-gradient(145deg, #2f2f2f, #02d45d 50%, #84ffb9);
 }

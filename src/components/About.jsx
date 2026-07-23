@@ -28,9 +28,9 @@ export function About() {
               SEO.
             </p>
             <p>
-              Já entreguei projetos para profissionais de saúde, segurança do
-              trabalho e advocacia, unindo visual profissional, estrutura clara
-              e chamadas para ação que realmente geram contato.
+              Já entreguei projetos para profissionais de saúde, bem-estar,
+              segurança do trabalho e advocacia, unindo visual profissional,
+              estrutura clara e chamadas para ação que realmente geram contato.
             </p>
           </div>
 
